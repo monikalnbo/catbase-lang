@@ -1,0 +1,12 @@
+/// catbase blood domain/symbols — 接口骨架，未实现。
+/// 职责：符号表与作用域：变量/函数/struct/内置名保护
+namespace catbase_blood.domain.symbols
+
+pub const MODULE: str = "domain/symbols"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/symbols"
+}

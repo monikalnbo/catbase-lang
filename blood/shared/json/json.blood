@@ -1,0 +1,12 @@
+/// catbase blood shared/json — 接口骨架，未实现。
+/// 职责：JSON 读写（报告/注册表/缓存元数据）
+namespace catbase_blood.shared.json
+
+pub const MODULE: str = "shared/json"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/json"
+}

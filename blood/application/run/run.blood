@@ -1,0 +1,12 @@
+/// catbase blood application/run — 接口骨架，未实现。
+/// 职责：编译并运行用例：产物执行与参数透传
+namespace catbase_blood.application.run
+
+pub const MODULE: str = "application/run"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/run"
+}

@@ -1,0 +1,12 @@
+/// catbase blood domain/types — 接口骨架，未实现。
+/// 职责：类型系统：基本类型、list/dict/bytes、any、None、子类型
+namespace catbase_blood.domain.types
+
+pub const MODULE: str = "domain/types"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/types"
+}

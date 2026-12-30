@@ -1,0 +1,12 @@
+/// catbase blood application/test_examples — 接口骨架，未实现。
+/// 职责：examples/*.cat 金标回归：逐个编译运行比对期望
+namespace catbase_blood.application.test_examples
+
+pub const MODULE: str = "application/test_examples"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/test_examples"
+}

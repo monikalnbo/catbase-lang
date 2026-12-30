@@ -1,0 +1,12 @@
+/// catbase blood infrastructure/package_registry — 接口骨架，未实现。
+/// 职责：包注册表客户端：索引查询、版本解析、下载
+namespace catbase_blood.infrastructure.package_registry
+
+pub const MODULE: str = "infrastructure/package_registry"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/package_registry"
+}

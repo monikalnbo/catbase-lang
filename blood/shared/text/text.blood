@@ -1,0 +1,12 @@
+/// catbase blood shared/text — 接口骨架，未实现。
+/// 职责：UTF-8 文本工具：行切分、转义、标识符校验
+namespace catbase_blood.shared.text
+
+pub const MODULE: str = "shared/text"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/text"
+}

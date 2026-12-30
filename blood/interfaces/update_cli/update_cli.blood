@@ -1,0 +1,12 @@
+/// catbase blood interfaces/update_cli — 接口骨架，未实现。
+/// 职责：updatecat：主程序自更新命令
+namespace catbase_blood.interfaces.update_cli
+
+pub const MODULE: str = "interfaces/update_cli"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "interfaces/update_cli"
+}

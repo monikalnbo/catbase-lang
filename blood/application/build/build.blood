@@ -1,0 +1,12 @@
+/// catbase blood application/build — 接口骨架，未实现。
+/// 职责：构建用例：目标产物（exe/.so/.a/静态/最小体积）与链接选项
+namespace catbase_blood.application.build
+
+pub const MODULE: str = "application/build"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/build"
+}

@@ -1,0 +1,12 @@
+/// catbase blood infrastructure/fs — 接口骨架，未实现。
+/// 职责：文件系统：读 .cat、写 .zig/产物、临时目录
+namespace catbase_blood.infrastructure.fs
+
+pub const MODULE: str = "infrastructure/fs"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/fs"
+}

@@ -1,0 +1,12 @@
+/// catbase blood interfaces/lsp — 接口骨架，未实现。
+/// 职责：编辑器接口：补全/跳转/诊断推送（对接 vscode-extension）
+namespace catbase_blood.interfaces.lsp
+
+pub const MODULE: str = "interfaces/lsp"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "interfaces/lsp"
+}

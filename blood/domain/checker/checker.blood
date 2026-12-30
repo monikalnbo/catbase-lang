@@ -1,0 +1,12 @@
+/// catbase blood domain/checker — 接口骨架，未实现。
+/// 职责：语义检查：类型检查、返回值、any 限制、软警告
+namespace catbase_blood.domain.checker
+
+pub const MODULE: str = "domain/checker"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/checker"
+}

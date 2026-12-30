@@ -1,0 +1,12 @@
+/// catbase blood domain/modules — 接口骨架，未实现。
+/// 职责：导入系统：import/from-import、包与子包解析规则
+namespace catbase_blood.domain.modules
+
+pub const MODULE: str = "domain/modules"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/modules"
+}

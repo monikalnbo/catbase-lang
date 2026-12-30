@@ -1,0 +1,12 @@
+/// catbase blood domain/builtins — 接口骨架，未实现。
+/// 职责：内置函数/类型注册表：print/input/range/File/HTTP 等签名
+namespace catbase_blood.domain.builtins
+
+pub const MODULE: str = "domain/builtins"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/builtins"
+}

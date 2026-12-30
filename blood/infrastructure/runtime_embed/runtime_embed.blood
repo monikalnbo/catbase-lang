@@ -1,0 +1,12 @@
+/// catbase blood infrastructure/runtime_embed — 接口骨架，未实现。
+/// 职责：runtime/runtime.zig 嵌入与版本对齐、按需裁剪
+namespace catbase_blood.infrastructure.runtime_embed
+
+pub const MODULE: str = "infrastructure/runtime_embed"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/runtime_embed"
+}

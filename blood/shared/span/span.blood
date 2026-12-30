@@ -1,0 +1,12 @@
+/// catbase blood shared/span — 接口骨架，未实现。
+/// 职责：源码位置：Span{file,line,col,len} 与合并
+namespace catbase_blood.shared.span
+
+pub const MODULE: str = "shared/span"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/span"
+}

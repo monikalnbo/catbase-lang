@@ -1,0 +1,12 @@
+/// catbase blood domain/hir — 接口骨架，未实现。
+/// 职责：中间表示：AST 降级、所有权/释放插入点、异常边
+namespace catbase_blood.domain.hir
+
+pub const MODULE: str = "domain/hir"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/hir"
+}

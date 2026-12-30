@@ -1,0 +1,12 @@
+/// catbase blood observability/logging — 接口骨架，未实现。
+/// 职责：结构化日志：module 字段、级别、开关
+namespace catbase_blood.observability.logging
+
+pub const MODULE: str = "observability/logging"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "observability/logging"
+}

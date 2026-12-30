@@ -1,0 +1,12 @@
+/// catbase blood interfaces/cli — 接口骨架，未实现。
+/// 职责：命令行入口 catbasecc：解析参数、子命令分发、退出码
+namespace catbase_blood.interfaces.cli
+
+pub const MODULE: str = "interfaces/cli"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "interfaces/cli"
+}

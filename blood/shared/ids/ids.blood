@@ -1,0 +1,12 @@
+/// catbase blood shared/ids — 接口骨架，未实现。
+/// 职责：稳定 ID：模块/符号/诊断编号
+namespace catbase_blood.shared.ids
+
+pub const MODULE: str = "shared/ids"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/ids"
+}

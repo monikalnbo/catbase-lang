@@ -1,0 +1,12 @@
+/// catbase blood infrastructure/process — 接口骨架，未实现。
+/// 职责：子进程：无 shell 调用 zig/cc，捕获 stdout/stderr/退出码
+namespace catbase_blood.infrastructure.process
+
+pub const MODULE: str = "infrastructure/process"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/process"
+}

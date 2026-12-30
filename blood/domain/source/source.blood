@@ -1,0 +1,12 @@
+/// catbase blood domain/source — 接口骨架，未实现。
+/// 职责：源文件模型：SourceFile、行列映射、import 图节点
+namespace catbase_blood.domain.source
+
+pub const MODULE: str = "domain/source"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/source"
+}

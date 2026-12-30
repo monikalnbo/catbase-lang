@@ -1,0 +1,12 @@
+/// catbase blood domain/parser — 接口骨架，未实现。
+/// 职责：语法分析：Token 流 → AST（{} 代码块、强类型声明）
+namespace catbase_blood.domain.parser
+
+pub const MODULE: str = "domain/parser"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/parser"
+}

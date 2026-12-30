@@ -1,0 +1,12 @@
+/// catbase blood domain/runtime_binding — 接口骨架，未实现。
+/// 职责：运行时绑定表：CatBase 内置 → runtime.zig 符号映射
+namespace catbase_blood.domain.runtime_binding
+
+pub const MODULE: str = "domain/runtime_binding"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/runtime_binding"
+}

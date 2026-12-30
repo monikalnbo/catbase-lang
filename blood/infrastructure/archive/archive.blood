@@ -1,0 +1,12 @@
+/// catbase blood infrastructure/archive — 接口骨架，未实现。
+/// 职责：压缩包解包与完整性校验（hash）
+namespace catbase_blood.infrastructure.archive
+
+pub const MODULE: str = "infrastructure/archive"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/archive"
+}

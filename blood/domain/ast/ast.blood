@@ -1,0 +1,12 @@
+/// catbase blood domain/ast — 接口骨架，未实现。
+/// 职责：抽象语法树节点定义：表达式/语句/声明/struct
+namespace catbase_blood.domain.ast
+
+pub const MODULE: str = "domain/ast"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/ast"
+}

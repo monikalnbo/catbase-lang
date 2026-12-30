@@ -1,0 +1,12 @@
+/// catbase blood infrastructure/cache — 接口骨架，未实现。
+/// 职责：增量编译缓存：源 hash → 中间产物
+namespace catbase_blood.infrastructure.cache
+
+pub const MODULE: str = "infrastructure/cache"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/cache"
+}

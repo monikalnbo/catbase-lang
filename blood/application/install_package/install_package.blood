@@ -1,0 +1,12 @@
+/// catbase blood application/install_package — 接口骨架，未实现。
+/// 职责：包安装用例：解析依赖、下载、校验、落盘
+namespace catbase_blood.application.install_package
+
+pub const MODULE: str = "application/install_package"
+
+/// 是否已有真实实现。骨架阶段恒为 false，禁止假绿。
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/install_package"
+}
